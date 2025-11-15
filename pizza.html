@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domino's Pizza</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 40px;
+            border-bottom:1px solid #ccc;
+        }
+        nav.links{display:flex;gap:20px}
+        nav button{
+            background:#ff2e63;
+            color:white;
+            padding:8px 15px;
+            border:none;
+            border-radius:4px;
+        }
+        .top{
+            padding:40px;
+        }
+        .toph2{margin-bottom:20px}
+        .top-grid{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:20px;
+        }
+        .card{
+            background:linear-gradient(to right,#ff416c,#ff4b2b);
+            padding:20px;
+            color:white;
+            border: radius 8px;
+            text-align:center;
+        }
+        .card img {width:100px;display:block;margin:auto;}
+        .card button{
+            background:white;
+            color:#ff2e63;
+            padding:8px 15px;
+            border:none;
+            margin-top:10px;
+            border-radius:4px;
+        }
+        .mid{
+            padding:40px;
+        }
+        .mid-grid{
+            display:grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:20px;
+            text-align:center;
+        }
+        .mid-card img{width:50px;}
+        .discover{color:red;font-size:14px;margin-top:5px;}
+        .bottom{
+            padding:40px;
+            display:flex;
+            justify-content:space-between;
+            text-align:center;
+            gap:30px;
+        }
+        .download img{width:120px;}
+    </style>
+</head>
+<body>
+  <nav>
+    <h1>Domino's Pizza</h1>
+    <div class="links">
+    <p>OUR MENU</p>
+    <p>ORDER ONLINE</p>
+    <p>GIFT CARD</p>
+    <p>CONTACT</p>
+    </div>
+    <button>Download App</button>
+  </nav> 
+  <section class="top" >
+    <h2>Order</h2>
+    <div class="top-grid">
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png/100"/>
+            <h3>VEG PIZZA</h3>
+            <p>A delight for veggie lovers!</p>
+            <button>VIEW ALL</button>
+        </div>
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png/100"/>
+            <h3>OUR MENU</h3>
+            <p>EXPLORE DELICIOUS PIZZAS!</p>
+            <button>VIEW ALL</button>
+        </div>
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png/100"/>
+            <h3>OUR MENU</h3>
+            <p>EXPLORE DELICIOUS PIZZAS!</p>
+            <button>VIEW ALL</button>
+        </div>
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png/100"/>
+            <h3>OUR MENU</h3>
+            <p>EXPLORE DELICIOUS PIZZAS!</p>
+            <button>VIEW ALL</button>
+        </div>
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png/100"/>
+            <h3>OUR MENU</h3>
+            <p>EXPLORE DELICIOUS PIZZAS!</p>
+            <button>VIEW ALL</button>
+        </div>
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png/100"/>
+            <h3>OUR MENU</h3>
+            <p>EXPLORE DELICIOUS PIZZAS!</p>
+            <button>VIEW ALL</button>
+        </div>        
+  </section>
+  <section class="mid">
+    <h2>Explore</h2>
+    <div class="mid-grid">
+        <div class="mid-card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"/>
+            <p>OUR MENU</p>
+            <span class="discover">DISCOVER PIZZA</span>
+    </div>
+    <div class="mid-grid">
+        <div class="mid-card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"/>
+            <p>OUR MENU</p>
+            <span class="discover">DISCOVER PIZZA</span>
+    </div>
+    <div class="mid-grid">
+        <div class="mid-card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"/>
+            <p>OUR MENU</p>
+            <span class="discover">DISCOVER PIZZA</span>
+    </div>
+    <div class="mid-grid">
+        <div class="mid-card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"/>
+            <p>OUR MENU</p>
+            <span class="discover">DISCOVER PIZZA</span>
+    </div>
+    <div class="mid-grid">
+        <div class="mid-card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"/>
+            <p>OUR MENU</p>
+            <span class="discover">DISCOVER PIZZA</span>
+    </div>
+    <div class="mid-grid">
+        <div class="mid-card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"/>
+            <p>OUR MENU</p>
+            <span class="discover">DISCOVER PIZZA</span>
+    </div>
+    <div class="mid-grid">
+        <div class="mid-card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"/>
+            <p>OUR MENU</p>
+            <span class="discover">DISCOVER PIZZA</span>
+    </div>
+    </div>
+  </section>
+  <section class="bottom">
+    <div>
+        <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%202.47.43%20PM_652243.png"/>
+    </div>
+    <div cladd="download">
+        <h2> UNLOCK EXCLUSIVE OFFERS</h2>
+        <p> Download the app now</p>
+    <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%202.47.43%20PM_652243.png"/>
+    <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%202.47.43%20PM_652243.png"/>
+     </div>
+    </div>
+  </section>
+</body>
+</html>
